@@ -1,10 +1,12 @@
-<h1 align="center">Привет, я m0moff 🩶</h1>
+<div align="center">
 
-<h3 align="center">Python & Godot Enthusiast | Vibe Coder</h3>
+  <h1>Привет, я m0moff 🩶</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1500&color=ffffff&center=true&vCenter=true&width=500&lines=Привет,+я+m0moff+🩶;Godot+🟦;Python+🟨🟦" alt="Typing SVG" />
-</p>
+  <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
+
+  <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
+
+</div>
 
 ---
 
