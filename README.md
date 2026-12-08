@@ -4,6 +4,11 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
+  <!-- Бейдж открытости к сотрудничеству -->
+  <a href="https://github.com/21062014savva-del?tab=repositories">
+    <img src="https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=for-the-badge&logo=github" alt="Open to Collaboration" />
+  </a>
+
   <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
 
 </div>
@@ -22,6 +27,9 @@
 
 *   🔭 **Изучаю:** Godot и Python.
 *   🌱 **В планах:** Написать проект на Python, чтобы он помогал вам.
+
+### 🚀 Мои проекты
+*(Скоро здесь появятся ссылки на мои работы. Пока в разработке!)*
 
 ### 📊 Моя статистика GitHub
 
