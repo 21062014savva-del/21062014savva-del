@@ -1,10 +1,9 @@
 <div align="center">
 
-  <h1>Привет, я m0moff🩶</h1>
+  <h1>Привет, я m0moff 🩶</h1>
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Вернул красивые иконки -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
 
 </div>
@@ -16,13 +15,13 @@
 Мой путь в IT начался с любопытства и желания создавать что-то интересное. Сейчас я активно изучаю **Python** и **Godot Engine (GDScript)**. Мне нравится писать код в удовольствие, экспериментировать с механиками и находить нестандартные решения.
 
 *   🐍 Учусь писать скрипты на **Python** для автоматизации и решения небольших задач.
-*   🎮 Учась создавать прототипы игр на **Godot**.
+*   🎮 Учусь создавать прототипы игр на **Godot**.
 *   💡 Иногда люблю **вайбкодить**.
 
 ### 🎯 Чем я занимаюсь сейчас
 
 *   🔭 **Изучаю:** Godot и Python.
-*   🌱 **В планах:** Написать проект на Python чтобы он помогал вам.
+*   🌱 **В планах:** Написать проект на Python, чтобы он помогал вам.
 
 ### 📊 Моя статистика GitHub
 
@@ -41,7 +40,6 @@
   <a href="https://www.donationalerts.com/r/m0noff" target="_blank">
     <img src="https://img.shields.io/badge/DonationAlerts-F96854?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="DonationAlerts" />
   </a>
-  <!-- Добавил Твич -->
   <a href="https://www.twitch.tv/m0noff" target="_blank">
     <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
   </a>
