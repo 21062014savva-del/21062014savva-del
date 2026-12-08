@@ -4,7 +4,6 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Все иконки в один ряд -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode&theme=dark" alt="My Skills" />
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/Zed_Editor_Logo.png" alt="Zed" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/c08025fe7cbdc056acd474acff507656.jpg" alt="DeepSeek" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
@@ -32,9 +31,9 @@
 ### 📊 Моя статистика GitHub
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="GitHub Stats" width="400" />
+  <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=2d333b&locale=ru" alt="GitHub Stats" width="400" />
   <br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="Top Languages" width="400" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=2d333b&locale=ru" alt="Top Languages" width="400" />
 </div>
 
 ### 📫 Как со мной связаться
