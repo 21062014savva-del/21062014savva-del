@@ -4,11 +4,8 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Иконки технологий (надежные бейджи) -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <!-- Вернул красивые иконки -->
+  <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
 
 </div>
 
@@ -44,6 +41,10 @@
   </a>
   <a href="https://www.donationalerts.com/r/m0noff" target="_blank">
     <img src="https://img.shields.io/badge/DonationAlerts-F96854?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="DonationAlerts" />
+  </a>
+  <!-- Добавил Твич -->
+  <a href="https://www.twitch.tv/m0noff" target="_blank">
+    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
   </a>
 </div>
 
