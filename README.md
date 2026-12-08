@@ -4,14 +4,13 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Иконки технологий: Skillicons (Python, Godot, Git, GitHub, VS Code) -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode&theme=dark" alt="My Skills" />
   
   <br/><br/>
 
-  <!-- Дополнительные бейджи: DeepSeek и Zed -->
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Zed-084081?style=for-the-badge&logo=zedindustries&logoColor=white" alt="Zed" />
+  <!-- Квадратные иконки DeepSeek и Zed -->
+  <img src="https://cdn.simpleicons.org/deepseek/4D6BFE" alt="DeepSeek" width="48" height="48" />
+  <img src="https://cdn.simpleicons.org/zedindustries/084081" alt="Zed" width="48" height="48" />
 
 </div>
 
