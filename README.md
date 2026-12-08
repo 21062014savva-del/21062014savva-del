@@ -4,11 +4,6 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Твоя загруженная гифка -->
-  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/light-yagami-fast-writing-0wat3yfb1j5hq5tf-ezgif.com-resize.gif" alt="Light Yagami GIF" width="480" />
-
-  <br/><br/>
-
   <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
 
 </div>
@@ -37,6 +32,13 @@
   <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="GitHub Stats" width="400" />
   <br/>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="Top Languages" width="400" />
+</div>
+
+---
+
+<!-- Гифка перенесена вниз -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/light-yagami-fast-writing-0wat3yfb1j5hq5tf-ezgif.com-resize.gif" alt="Light Yagami GIF" width="480" />
 </div>
 
 ### 📫 Как со мной связаться
