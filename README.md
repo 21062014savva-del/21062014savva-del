@@ -4,14 +4,10 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Базовые иконки (Python, Godot, Git, GitHub, VS Code) -->
+  <!-- Все иконки в один ряд -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode&theme=dark" alt="My Skills" />
-  
-  <br/><br/>
-
-  <!-- Твои загруженные иконки (Zed и DeepSeek) -->
-  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/Zed_Editor_Logo.png" alt="Zed" width="48" height="48" style="border-radius: 10px;" />
-  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/c08025fe7cbdc056acd474acff507656.jpg" alt="DeepSeek" width="48" height="48" style="border-radius: 10px;" />
+  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/Zed_Editor_Logo.png" alt="Zed" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
+  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/c08025fe7cbdc056acd474acff507656.jpg" alt="DeepSeek" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
 
 </div>
 
