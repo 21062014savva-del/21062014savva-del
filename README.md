@@ -23,6 +23,7 @@
 
 ### 📊 Моя статистика GitHub
 
+
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=2d333b&locale=ru" alt="GitHub Stats" width="400" />
   <br/>
@@ -31,6 +32,7 @@
 
 
 ### 📫 Как со мной связаться
+
 
 <div align="center">
   <a href="https://t.me/fa1gtberloga" target="_blank">
