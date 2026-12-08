@@ -38,7 +38,7 @@
   <a href="https://t.me/fa1gtberloga" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="[[https://www.donationalerts.com/r/monoff]]" target="_blank">
+  <a href="https://www.donationalerts.com/r/monoff" target="_blank">
     <img src="https://img.shields.io/badge/DonationAlerts-F96854?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="DonationAlerts" />
   </a>
   <a href="https://www.twitch.tv/m0noff" target="_blank">
