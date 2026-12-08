@@ -1,6 +1,7 @@
 <div align="center">
 
-  <h1>Привет, я m0moff 🩶</h1>
+  <!-- Анимированный заголовок -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1500&color=ffffff&center=true&vCenter=true&width=600&lines=Привет,+я+m0moff+🩶;Godot+🟦;Python+🟨🟦" alt="Typing SVG" />
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
@@ -64,7 +65,6 @@
 
 <br/>
 
-<!-- Гифка теперь в самом низу -->
 <div align="center">
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/light-yagami-fast-writing-0wat3yfb1j5hq5tf-ezgif.com-resize.gif" alt="Light Yagami GIF" width="480" />
 </div>
