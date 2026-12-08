@@ -4,7 +4,6 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Здесь мы добавляем иконки технологий (как на скрине) -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode,linux&theme=dark" alt="My Skills" />
 
 </div>
@@ -23,11 +22,11 @@
 ### 📊 Моя статистика GitHub
 
 <div align="center">
-  <!-- Этот виджет генерирует карточку, как у Flowseal, но с вашими данными -->
-  <img src="https://github-readme-stats.vercel.app/api?username=21062014savva-del&show_icons=true&theme=radical&hide_border=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=1c1c1c" alt="GitHub Stats" width="400" />
+  <!-- Карточка общей статистики -->
+  <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&theme=radical&hide_border=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=1c1c1c" alt="GitHub Stats" width="400" />
   <br/>
-  <!-- Этот виджет показывает, на каких языках вы пишете больше всего -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=21062014savva-del&layout=compact&theme=radical&hide_border=true&title_color=ff69b4&text_color=ffffff&bg_color=1c1c1c" alt="Top Languages" width="400" />
+  <!-- Карточка с используемыми языками -->
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&theme=radical&hide_border=true&title_color=ff69b4&text_color=ffffff&bg_color=1c1c1c" alt="Top Languages" width="400" />
 </div>
 
 ### 📫 Как со мной связаться
@@ -44,7 +43,6 @@
 <br/>
 
 <div align="center">
-  <!-- Это мой добавленный элемент - счетчик просмотров вашего профиля -->
   <img src="https://komarev.com/ghpvc/?username=21062014savva-del&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
