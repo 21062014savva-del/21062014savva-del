@@ -1,10 +1,14 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=478CBF&center=true&vCenter=true&width=600&lines=Привет,+я+Fa1GT+👋;Python+%26+Godot+Разработчик;Пишу+код+для+души" alt="Typing SVG" />
+  <h1>Привет, я Fa1GT 👋</h1>
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode,linux&theme=dark" alt="My Skills" />
+  <!-- Иконки технологий (надежные бейджи) -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
@@ -17,7 +21,12 @@
 *   🐍 Пишу скрипты на **Python** для автоматизации и решения небольших задач.
 *   🎮 Создаю прототипы игр на **Godot**.
 *   💡 Учусь новому через практику и "вайбкодинг".
-*   🚀 Сейчас работаю над своими первыми игровыми проектами.
+
+### 🎯 Чем я занимаюсь сейчас
+
+*   🔭 **Изучаю:** Архитектуру игр на Godot и паттерны проектирования.
+*   🌱 **В планах:** Написать свою первую полноценную мини-игру и выложить её сюда.
+*   💬 **Спроси меня о:** Python, GDScript, лайфхаках в Godot.
 
 ### 📊 Моя статистика GitHub
 
