@@ -22,11 +22,9 @@
 ### 📊 Моя статистика GitHub
 
 <div align="center">
-  <!-- Карточка общей статистики -->
-  <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&theme=radical&hide_border=true&title_color=ff69b4&icon_color=ff69b4&text_color=ffffff&bg_color=1c1c1c" alt="GitHub Stats" width="400" />
+  <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="GitHub Stats" width="400" />
   <br/>
-  <!-- Карточка с используемыми языками -->
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&theme=radical&hide_border=true&title_color=ff69b4&text_color=ffffff&bg_color=1c1c1c" alt="Top Languages" width="400" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="Top Languages" width="400" />
 </div>
 
 ### 📫 Как со мной связаться
