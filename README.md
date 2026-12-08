@@ -4,11 +4,7 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Бейдж открытости к сотрудничеству -->
-  <a href="https://github.com/21062014savva-del?tab=repositories">
-    <img src="https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=for-the-badge&logo=github" alt="Open to Collaboration" />
-  </a>
-
+  <!-- Иконки технологий (стоят ровно) -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
 
 </div>
@@ -50,6 +46,15 @@
   </a>
   <a href="https://www.twitch.tv/m0noff" target="_blank">
     <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Плашка Open to Collaboration перенесена сюда, вниз -->
+<div align="center">
+  <a href="https://github.com/21062014savva-del?tab=repositories">
+    <img src="https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=for-the-badge&logo=github" alt="Open to Collaboration" />
   </a>
 </div>
 
