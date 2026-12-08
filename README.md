@@ -34,13 +34,6 @@
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="Top Languages" width="400" />
 </div>
 
----
-
-<!-- Гифка перенесена вниз -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/light-yagami-fast-writing-0wat3yfb1j5hq5tf-ezgif.com-resize.gif" alt="Light Yagami GIF" width="480" />
-</div>
-
 ### 📫 Как со мной связаться
 
 <div align="center">
@@ -69,6 +62,9 @@
   <img src="https://komarev.com/ghpvc/?username=21062014savva-del&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
-<p align="center">
-  <i>"Код может быть неидеальным, но он работает (обычно)."</i>
-</p>
+<br/>
+
+<!-- Гифка теперь в самом низу -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/light-yagami-fast-writing-0wat3yfb1j5hq5tf-ezgif.com-resize.gif" alt="Light Yagami GIF" width="480" />
+</div>
