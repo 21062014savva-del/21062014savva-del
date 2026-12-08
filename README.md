@@ -7,10 +7,10 @@
   <!-- Основные иконки: Python, Godot, Git, GitHub, VS Code, PyCharm, Blender -->
   <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode,pycharm,blender&theme=dark" alt="My Skills" />
   
-  <!-- Кастомные иконки: Zed, DeepSeek, Aseprite -->
+  <!-- Кастомные иконки: Zed, DeepSeek, Aseprite (твоя скачанная) -->
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/Zed_Editor_Logo.png" alt="Zed" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/c08025fe7cbdc056acd474acff507656.jpg" alt="DeepSeek" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
-  <img src="https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white" alt="Aseprite" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
+  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/unnamed.jpg" alt="Aseprite" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
 
 </div>
 
