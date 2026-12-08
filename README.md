@@ -4,7 +4,11 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Иконки технологий (стоят ровно) -->
+  <!-- Твоя гифка Лайта Ягами -->
+  <img src="https://media.tenor.com/12059290241914406003/tenor.gif" alt="Light Yagami GIF" width="400" />
+
+  <br/><br/>
+
   <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
 
 </div>
@@ -51,7 +55,6 @@
 
 <br/>
 
-<!-- Плашка Open to Collaboration перенесена сюда, вниз -->
 <div align="center">
   <a href="https://github.com/21062014savva-del?tab=repositories">
     <img src="https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=for-the-badge&logo=github" alt="Open to Collaboration" />
