@@ -4,9 +4,13 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode&theme=dark" alt="My Skills" />
+  <!-- Основные иконки: Python, Godot, Git, GitHub, VS Code, PyCharm, Blender -->
+  <img src="https://skillicons.dev/icons?i=py,godot,git,github,vscode,pycharm,blender&theme=dark" alt="My Skills" />
+  
+  <!-- Кастомные иконки: Zed, DeepSeek, Aseprite -->
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/Zed_Editor_Logo.png" alt="Zed" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
   <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/c08025fe7cbdc056acd474acff507656.jpg" alt="DeepSeek" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
+  <img src="https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white" alt="Aseprite" width="48" height="48" style="border-radius: 10px; margin-left: 5px;" />
 
 </div>
 
@@ -31,10 +35,8 @@
 ### 📊 Моя статистика GitHub
 
 <div align="center">
-  <!-- Русская карточка статистики -->
   <img src="https://github-readme-stats.shion.dev/api?username=21062014savva-del&show_icons=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=ffffff&bg_color=2d333b&locale=ru" alt="GitHub Stats" width="400" />
   <br/>
-  <!-- Английская карточка языков (без локали) -->
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=21062014savva-del&layout=compact&hide_border=true&title_color=ffffff&text_color=ffffff&bg_color=2d333b" alt="Top Languages" width="400" />
 </div>
 
