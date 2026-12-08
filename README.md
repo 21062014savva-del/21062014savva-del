@@ -4,8 +4,8 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Твоя гифка Лайта Ягами -->
-  <img src="https://media.tenor.com/12059290241914406003/tenor.gif" alt="Light Yagami GIF" width="400" />
+  <!-- Рабочая гифка Лайта Ягами -->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z3cTZ5eWp4Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6JmVuZD1naWZ5JmN0PWc/3o7TKsQ8UQ5d1JqZ2E/giphy.gif" alt="Light Yagami GIF" width="400" />
 
   <br/><br/>
 
