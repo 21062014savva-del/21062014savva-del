@@ -4,8 +4,8 @@
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
-  <!-- Рабочая гифка Лайта Ягами -->
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z3cTZ5eWp4Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6JmVuZD1naWZ5JmN0PWc/3o7TKsQ8UQ5d1JqZ2E/giphy.gif" alt="Light Yagami GIF" width="400" />
+  <!-- Твоя загруженная гифка -->
+  <img src="https://raw.githubusercontent.com/21062014savva-del/21062014savva-del/main/light-yagami-fast-writing-0wat3yfb1j5hq5tf-ezgif.com-resize.gif" alt="Light Yagami GIF" width="480" />
 
   <br/><br/>
 
