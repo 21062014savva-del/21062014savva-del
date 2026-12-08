@@ -1,8 +1,9 @@
 <div align="center">
 
-  <!-- Анимированный заголовок -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1500&color=ffffff&center=true&vCenter=true&width=600&lines=Привет,+я+m0moff+🩶;Godot+🟦;Python+🟨🟦" alt="Typing SVG" />
+  <!-- Анимированный заголовок (латиница + эмодзи) -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1500&color=ffffff&center=true&vCenter=true&width=600&lines=Hi,+I'm+m0moff+🩶;Godot+🟦;Python+🟨🟦" alt="Typing SVG" />
 
+  <p><b>Привет, я m0moff 🩶</b></p>
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
   <img src="https://skillicons.dev/icons?i=py,godot,git,github&theme=dark" alt="My Skills" />
