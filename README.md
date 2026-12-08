@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>Привет, я m0moff 🩶</h1>
+  <h1>Привет, я m0noff 🩶</h1>
 
   <p><b>Python & Godot Enthusiast | Vibe Coder</b></p>
 
